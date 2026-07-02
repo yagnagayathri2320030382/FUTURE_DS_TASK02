@@ -102,7 +102,7 @@ docs/
 
 ## Author
 
-Your Name
+gayathri 
 
 Data Science & Analytics Internship
 
